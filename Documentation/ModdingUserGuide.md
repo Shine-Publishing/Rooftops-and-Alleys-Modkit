@@ -134,6 +134,7 @@ Create a data asset by following these steps:
 To distribute your mod:
 - **Go to** [https://mod.io/g/rooftops-alleys](https://mod.io/g/rooftops-alleys).  
 - Create an account or log in to an existing one. Then select **Add UGC** at the top of the page. Follow the instructions and be sure to tag your mod accordingly.
+> **/!\\ Please tag the modded maps as "Full Level" and not maps otherwise other players will not be prompted to download the map prior to joining an online session /!\\**
 
 ### For Windows
 For Windows, you will need to package the mod yourself:
@@ -164,6 +165,9 @@ First, make sure to package your mod **source files** into a `.zip` archive:
 - Open the **Mods** subdirectory
 - Open your mod folder
 - Select the **Content** folder and the **.uplugin** file, and compress them into a `.zip` archive.
+> [!WARNING]
+> Upload **source files only** (uncooked `Content` folder + `.uplugin`). Do not include packaged or cooked files (`.pak`, `.utoc`, `.ucas`, `Saved/Cooked`): they are platform-specific and cannot be used for console cooking.
+
 
 Go to the Modio web interface and create a new mod. When asked to upload files for your mod, select **With Cloud Cooking**, upload your `.zip` archive, and select all 3 platforms (PS5, XSX, and Switch 2). Your mod will be packaged and distributed for those platforms.  
 Don’t forget to **set the version number** of your mod; otherwise, it won’t get published!
